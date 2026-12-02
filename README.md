@@ -47,6 +47,7 @@ The global casual gaming market is estimated at **$22.5 Billion** and is **moder
 | **[PlayFirst Collection](https://www.playfirst.com/)** 🍳 | $2.99 (One-time purchase per title) | 60-minute free trial per game | $25 Million Revenue (Glu Mobile / EA) | Collection featuring Diner Dash and iconic casual time management and simulation games. | Fans of time management and simulation games. |
 | **[MSN Games Collection](https://zone.msn.com/en-us/games)** 🌐 | $1.99/month (MSN Premium Ad-Free) | Free forever with ad support | Included in Microsoft ($245.1B Rev) | Web-based casual games portal featuring Solitaire, Mahjong, Crosswords, and quick-play puzzles. | Browser players needing quick play. |
 | **[Hoyle Card Games](https://www.hoylegames.com/)** ♠️ | $19.99 (One-time purchase) | Free demo version with 3 playable games | $10 Million Revenue | Long-running series of card game collections featuring Poker, Bridge, Euchre, Hearts, and interactive tutorials. | Card game enthusiasts wanting teaching tools. |
+| **[Ant Games](https://antgames.ai/)** 🐜 | Free (Ad-supported, no pay-to-win) | Free forever with ad support; no sign-up or install required | Independent studio | Collection of free original browser games including Warship Workshop (3D warship builder & space auto battler), Bridge Stress Test (60-level bridge physics sim), Scarecrow Smasher (move-only arena brawler), and Star Against the Dark (space survivor-like roguelite). | Browser players wanting free instant-play original strategy, physics, and arcade games. |
 
 ---
 
